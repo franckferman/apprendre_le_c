@@ -1,0 +1,13 @@
+*.o
+*.so
+*.a
+*.out
+*.exe
+
+.vscode/
+.idea/
+*.code-workspace
+
+Thumbs.db
+Desktop.ini
+.DS_Store
